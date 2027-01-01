@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+    <title>Kangajey x Zeze Studio - Katalog Desain & Tema Undangan Digital</title>
+    <meta name="description" content="Koleksi 243+ Desain & Tema Undangan Digital Online Eksklusif dari Kangajey x Zeze Studio. Pilih tema favorit, salin nama tema, dan pesan sekarang.">
+    <link rel="shortcut icon" href="icon/favicon.ico" type="image/x-icon">
+    
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="css/bootstrap5.min.css">
+    <link rel="stylesheet" href="AdminLTE/plugins/fontawesome-free/css/all.min.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        :root {
+            --kz-primary: #0f766e;
+            --kz-primary-hover: #115e59;
+            --kz-primary-light: #f0fdfa;
+            --kz-accent: #d97706;
+            --kz-dark: #0f172a;
+            --kz-card-border: #e2e8f0;
+            --kz-soft-bg: #f8fafc;
+            --kz-radius-sm: 10px;
+            --kz-radius-md: 14px;
+            --kz-radius-lg: 20px;
+        }
+
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #334155;
+            font-family: 'dmsans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+            padding-bottom: 70px; /* Space for mobile bottom bar */
+        }
+
+        @media (min-width: 768px) {
+            body {
+                padding-bottom: 0;
+            }
+        }
+
+        /* Navbar Header */
+        .kz-navbar {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid #e2e8f0;
+            position: sticky;
+            top: 0;
+            z-index: 1030;
+            transition: all 0.3s ease;
+        }
+
+        .brand-emblem {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, #0f766e, #0d9488);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-weight: 900;
+            font-size: 1.05rem;
+            letter-spacing: -0.5px;
+            box-shadow: 0 4px 10px rgba(15, 118, 110, 0.25);
+            margin-right: 10px;
+            flex-shrink: 0;
+        }
+
+        .brand-title {
+            font-family: 'glacial', 'dmsans', sans-serif;
+            font-weight: 800;
+            font-size: 1.15rem;
+            color: #0f172a;
+            letter-spacing: -0.3px;
+            line-height: 1.15;
+            white-space: nowrap;
+        }
+        .brand-subtitle {
+            font-size: 0.68rem;
+            color: #64748b;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        /* Hero Banner */
+        .catalog-hero {
+            background: linear-gradient(135deg, #f0fdfa 0%, #fefce8 50%, #f1f5f9 100%);
+            border-bottom: 1px solid #e2e8f0;
+            padding: 2.25rem 0 1.75rem;
+            position: relative;
+            overflow: hidden;
+        }
+        @media (min-width: 768px) {
+            .catalog-hero {
+                padding: 3.5rem 0 2.5rem;
+            }
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #ffffff;
+            color: #0f766e;
+            border: 1px solid #ccfbf1;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.35rem 0.85rem;
+            border-radius: 50rem;
+            box-shadow: 0 2px 8px rgba(15, 118, 110, 0.08);
+            margin-bottom: 0.75rem;
+        }
+
+        .hero-title {
+            font-family: 'glacial', 'dmsans', sans-serif;
+            font-weight: 900;
+            font-size: 1.75rem;
+            color: #0f172a;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+        @media (min-width: 768px) {
+            .hero-title {
+                font-size: 2.35rem;
+            }
+        }
+
+        .hero-title .brand-highlight {
+            background: linear-gradient(135deg, #0f766e, #0284c7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-desc {
+            font-size: 0.92rem;
+            color: #475569;
+            max-width: 620px;
+            margin: 0.5rem auto 1.25rem;
+            line-height: 1.5;
+            padding: 0 12px;
+        }
+        @media (min-width: 768px) {
+            .hero-desc {
+                font-size: 1.05rem;
+                margin: 0.75rem auto 1.5rem;
+            }
+        }
+
+        .stat-pill {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            color: #334155;
+            font-size: 0.76rem;
+            font-weight: 700;
+            padding: 0.35rem 0.75rem;
+            border-radius: 50rem;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+            white-space: nowrap;
+        }
+
+        /* Filter Controls */
+        .filter-panel {
+            background: #ffffff;
+            border-radius: var(--kz-radius-md);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.04);
+            padding: 1rem;
+            margin-top: -1.25rem;
+            position: relative;
+            z-index: 20;
+            border: 1px solid #e2e8f0;
+        }
+        @media (min-width: 768px) {
+            .filter-panel {
+                border-radius: var(--kz-radius-lg);
+                padding: 1.35rem 1.5rem;
+                margin-top: -1.75rem;
+            }
+        }
+
+        .search-box {
+            position: relative;
+        }
+        .search-box i {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+        .search-box input {
+            padding-left: 40px;
+            padding-right: 36px;
+            border-radius: 50rem;
+            border: 1.5px solid #cbd5e1;
+            height: 44px;
+            font-size: 16px !important; /* Prevents auto-zoom in iOS Safari */
+            transition: all 0.2s ease;
+        }
+        .search-box input:focus {
+            border-color: #0f766e;
+            box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+        }
+        .search-clear-btn {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #94a3b8;
+            font-size: 0.9rem;
+            display: none;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        /* Filter Selects on Mobile */
+        .select-filter-custom {
+            height: 44px;
+            font-size: 16px !important; /* Prevents iOS auto-zoom */
+            border-radius: 50rem;
+            border: 1.5px solid #cbd5e1;
+        }
+
+        .category-scroll-container {
+            position: relative;
+        }
+        .category-scroll {
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            padding: 6px 2px 8px;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none; /* Hide scrollbar for clean mobile feel */
+        }
+        .category-scroll::-webkit-scrollbar {
+            display: none;
+        }
+        .cat-chip {
+            white-space: nowrap;
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #e2e8f0;
+            padding: 6px 13px;
+            border-radius: 50rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            user-select: none;
+            flex-shrink: 0;
+            touch-action: manipulation;
+        }
+        .cat-chip:active {
+            transform: scale(0.96);
+        }
+        .cat-chip.active {
+            background: #0f766e;
+            color: #ffffff;
+            border-color: #0f766e;
+            box-shadow: 0 2px 8px rgba(15, 118, 110, 0.35);
+        }
+
+        /* Template Cards */
+        .template-card {
+            border-radius: var(--kz-radius-md);
+            overflow: hidden;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        .template-card:active {
+            transform: scale(0.985);
+        }
+        @media (min-width: 768px) {
+            .template-card {
+                border-radius: var(--kz-radius-lg);
+            }
+            .template-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 14px 28px rgba(15, 23, 42, 0.08);
+                border-color: #99f6e4;
+            }
+        }
+
+        .thumb-box {
+            position: relative;
+            width: 100%;
+            padding-bottom: 100%;
+            background-color: #f1f5f9;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        .thumb-img {
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .thumb-hover-overlay {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(15, 23, 42, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: 700;
+            gap: 6px;
+        }
+        @media (hover: hover) {
+            .thumb-box:hover .thumb-hover-overlay {
+                opacity: 1;
+            }
+        }
+
+        .badge-ribbon {
+            position: absolute;
+            top: 8px; right: 8px;
+            font-size: 0.65rem;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 50rem;
+            text-transform: uppercase;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+            letter-spacing: 0.4px;
+            z-index: 2;
+        }
+        @media (min-width: 768px) {
+            .badge-ribbon {
+                font-size: 0.72rem;
+                padding: 4px 10px;
+                top: 10px; right: 10px;
+            }
+        }
+        .ribbon-premium {
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #ffffff;
+        }
+        .ribbon-gratis {
+            background: linear-gradient(135deg, #10b981, #059669);
+            color: #ffffff;
+        }
+
+        .card-body-content {
+            padding: 0.65rem 0.75rem 0.4rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        @media (min-width: 768px) {
+            .card-body-content {
+                padding: 0.9rem 1rem 0.5rem;
+            }
+        }
+
+        .template-name {
+            font-family: 'roboto', sans-serif;
+            font-weight: 700;
+            font-size: 0.85rem;
+            color: #0f172a;
+            margin-bottom: 4px;
+            text-align: center;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        @media (min-width: 768px) {
+            .template-name {
+                font-size: 0.95rem;
+                margin-bottom: 6px;
+            }
+        }
+
+        .paket-status-box {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 3px 6px;
+            font-size: 0.72rem;
+            color: #475569;
+            text-align: center;
+            margin-bottom: 6px;
+        }
+        @media (min-width: 768px) {
+            .paket-status-box {
+                font-size: 0.78rem;
+                padding: 4px 8px;
+                margin-bottom: 8px;
+            }
+        }
+
+        .card-actions {
+            padding: 0.4rem 0.65rem 0.65rem;
+            background: transparent;
+            border-top: 1px solid #f1f5f9;
+        }
+        @media (min-width: 768px) {
+            .card-actions {
+                padding: 0.6rem 0.9rem 0.9rem;
+            }
+        }
+
+        .btn-action-mobile {
+            min-height: 38px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            touch-action: manipulation;
+        }
+
+        .btn-view-preview {
+            background: #f1f5f9;
+            color: #334155;
+            border: 1px solid #cbd5e1;
+            border-radius: 50rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            transition: all 0.2s ease;
+        }
+        .btn-view-preview:active {
+            background: #e2e8f0;
+            transform: scale(0.96);
+        }
+
+        .btn-copy-template {
+            background: linear-gradient(135deg, #0f766e, #0d9488);
+            color: #ffffff;
+            border: none;
+            border-radius: 50rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            transition: all 0.2s ease;
+            box-shadow: 0 2px 6px rgba(15, 118, 110, 0.25);
+        }
+        .btn-copy-template:active {
+            transform: scale(0.96);
+        }
+        .btn-copy-template.copied {
+            background: #10b981 !important;
+            color: #ffffff !important;
+        }
+
+        /* Modal Styles (Mobile Sheet Style) */
+        @media (max-width: 576px) {
+            .modal-dialog-bottom-sheet {
+                margin: 0;
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                width: 100%;
+                max-width: 100%;
+            }
+            .modal-dialog-bottom-sheet .modal-content {
+                border-bottom-left-radius: 0 !important;
+                border-bottom-right-radius: 0 !important;
+                max-height: 85vh;
+                display: flex;
+                flex-direction: column;
+            }
+            .modal-sheet-handle {
+                width: 40px;
+                height: 5px;
+                background: #cbd5e1;
+                border-radius: 10px;
+                margin: 8px auto 4px;
+            }
+        }
+
+        .modal-device-frame {
+            background: #0f172a;
+            border-radius: 16px;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .phone-mockup {
+            max-width: 320px;
+            width: 100%;
+            background: #ffffff;
+            border: 8px solid #1e293b;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            position: relative;
+        }
+        .phone-mockup img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Toast Notification (Mobile friendly position) */
+        .kz-toast-container {
+            position: fixed;
+            bottom: 78px; /* Above mobile bottom bar */
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 1090;
+            pointer-events: none;
+            width: 90%;
+            max-width: 400px;
+        }
+        @media (min-width: 768px) {
+            .kz-toast-container {
+                bottom: 28px;
+                width: auto;
+            }
+        }
+
+        .kz-toast {
+            background: #0f172a;
+            color: #ffffff;
+            padding: 12px 20px;
+            border-radius: 50rem;
+            font-size: 0.88rem;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            opacity: 0;
+            transform: translateY(15px);
+            transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-align: center;
+        }
+        .kz-toast.show {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+
+        /* Mobile Sticky Bottom Bar (App-like Navigation) */
+        .kz-mobile-bottom-bar {
+            position: fixed;
+            bottom: 0; left: 0; right: 0;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            z-index: 1025;
+            padding: 0 8px;
+            box-shadow: 0 -4px 16px rgba(0,0,0,0.04);
+        }
+        .m-nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: #64748b;
+            text-decoration: none;
+            font-size: 0.72rem;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 12px;
+            transition: all 0.2s ease;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+        .m-nav-item i {
+            font-size: 1.15rem;
+            margin-bottom: 2px;
+        }
+        .m-nav-item:active, .m-nav-item.active {
+            color: #0f766e;
+        }
+        .m-nav-item-wa {
+            color: #16a34a !important;
+        }
+        .m-nav-item-wa i {
+            font-size: 1.25rem;
+        }
+
+        /* Floating Back to Top on Desktop */
+        .btn-back-top {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: #ffffff;
+            color: #0f172a;
+            border: 1px solid #cbd5e1;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 990;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .btn-back-top:hover {
+            background: #0f766e;
+            color: #ffffff;
+            border-color: #0f766e;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navbar -->
+    <header class="kz-navbar py-2">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="index.html" class="d-flex align-items-center text-decoration-none">
+                <div class="brand-emblem">KZ</div>
+                <div>
+                    <div class="brand-title">Kangajey x Zeze Studio</div>
+                    <div class="brand-subtitle">Digital Invitation</div>
+                </div>
+            </a>
+            
+            <div class="d-flex align-items-center gap-2">
+                <button type="button" class="btn btn-outline-primary btn-sm rounded-pill fw-bold d-none d-md-inline-block" data-bs-toggle="modal" data-bs-target="#categoryModal">
+                    <i class="fa fa-filter me-1"></i> Pilih Kategori
+                </button>
+                <a href="https://wa.me/?text=Halo%20Kangajey%20x%20Zeze%20Studio%2C%20saya%20tertarik%20untuk%20konsultasi%20pembuatan%20undangan%20digital" target="_blank" class="btn btn-success btn-sm rounded-pill fw-bold text-white shadow-sm d-flex align-items-center">
+                    <i class="fab fa-whatsapp me-1 fa-lg"></i> <span class="d-none d-sm-inline">Chat WA</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="catalog-hero text-center">
+        <div class="container px-3">
+            <div class="hero-badge">
+                <i class="fa fa-gem text-warning"></i> Official Catalog • Kangajey x Zeze Studio
+            </div>
+            <h1 class="hero-title mb-1">
+                Katalog Desain & <span class="brand-highlight">Tema Undangan</span>
+            </h1>
+            <p class="hero-desc">
+                Koleksi <strong>243 template desain</strong> undangan digital online karya <strong>Kangajey x Zeze Studio</strong>. 
+                Pilih tema impianmu, klik <strong>"Salin Nama"</strong>, dan konsultasikan bersama kami.
+            </p>
+
+            <div class="d-flex justify-content-center flex-wrap gap-2 mb-1">
+                <span class="stat-pill"><i class="fa fa-layer-group text-primary me-1"></i> 243 Tema</span>
+                <span class="stat-pill"><i class="fa fa-crown text-warning me-1"></i> 220+ Premium</span>
+                <span class="stat-pill"><i class="fa fa-gift text-success me-1"></i> Versi Gratis</span>
+                <span class="stat-pill"><i class="fa fa-tags text-info me-1"></i> 12 Kategori</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter & Search Section -->
+    <section class="container px-3 pb-3" id="katalog">
+        <div class="filter-panel">
+            <div class="row g-2 g-md-3 align-items-center">
+                <!-- Search Box -->
+                <div class="col-12 col-md-6 col-lg-5">
+                    <div class="search-box">
+                        <i class="fa fa-search"></i>
+                        <input type="text" id="searchInput" class="form-control" placeholder="Cari tema (misal: Wedding 056, Syar'i, Khitan)..." autocomplete="off">
+                        <button type="button" id="searchClearBtn" class="search-clear-btn" onclick="clearSearchInput()" title="Hapus pencarian">
+                            <i class="fa fa-times-circle"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Paket Filter -->
+                <div class="col-6 col-md-3 col-lg-3">
+                    <select id="selectPaket" class="form-select select-filter-custom">
+                        <option value="ALL">Semua Paket</option>
+                        <option value="PREMIUM">⭐ Premium</option>
+                        <option value="GRATIS">🎁 Gratis</option>
+                    </select>
+                </div>
+
+                <!-- Sort Order Filter -->
+                <div class="col-6 col-md-3 col-lg-2">
+                    <select id="selectOrder" class="form-select select-filter-custom">
+                        <option value="newest">🕒 Terbaru</option>
+                        <option value="popular">🔥 Populer</option>
+                        <option value="az">🔤 Nama A-Z</option>
+                        <option value="za">🔤 Nama Z-A</option>
+                    </select>
+                </div>
+
+                <!-- Category Modal Trigger (Desktop) -->
+                <div class="col-12 col-lg-2 d-none d-lg-block text-end">
+                    <button class="btn btn-outline-primary rounded-pill w-100 fw-bold d-flex align-items-center justify-content-center" style="height: 44px;" data-bs-toggle="modal" data-bs-target="#categoryModal">
+                        <i class="fa fa-filter me-2"></i> Kategori (<span id="catNameBadge">Semua</span>)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Swipeable Category Chips -->
+            <div class="mt-2 pt-2 border-top">
+                <div class="d-flex align-items-center justify-content-between mb-1">
+                    <span class="text-muted small fw-bold text-uppercase" style="font-size: 0.72rem;"><i class="fa fa-list me-1"></i> Kategori:</span>
+                    <span class="small text-muted" id="resultsCount" style="font-size: 0.75rem;">243 template</span>
+                </div>
+                <div class="category-scroll-container">
+                    <div class="category-scroll" id="categoryChipsContainer">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Template Gallery Section -->
+    <main class="container px-2 px-sm-3 pb-5 flex-grow-1">
+        <!-- Active Filter Pill -->
+        <div id="filterAlert" class="alert alert-light border d-none justify-content-between align-items-center py-2 px-3 rounded-pill mb-3 shadow-sm" style="font-size: 0.85rem;">
+            <div class="text-truncate me-2">
+                <i class="fa fa-info-circle text-primary me-1"></i>
+                <span id="filterAlertText">Filter aktif...</span>
+            </div>
+            <button class="btn btn-sm btn-link text-danger text-decoration-none fw-bold p-0 flex-shrink-0" onclick="resetAllFilters()">
+                <i class="fa fa-times-circle me-1"></i> Reset
+            </button>
+        </div>
+
+        <!-- 2-Column Responsive Card Grid on Mobile -->
+        <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 g-sm-3 g-md-4" id="templateGrid">
+            <!-- Template cards rendered dynamically -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="text-center py-5 d-none">
+            <div class="mb-3">
+                <i class="fa fa-search text-muted" style="font-size: 3rem;"></i>
+            </div>
+            <h5 class="fw-bold text-secondary">Tidak ada tema yang cocok</h5>
+            <p class="text-muted small">Coba ubah kata kunci pencarian atau pilih kategori lain.</p>
+            <button class="btn btn-primary rounded-pill px-4 btn-sm fw-bold" onclick="resetAllFilters()">Tampilkan Semua Tema</button>
+        </div>
+
+        <!-- Load More Container -->
+        <div class="text-center mt-4 mb-4" id="loadMoreContainer">
+            <button id="btnLoadMore" class="btn btn-primary rounded-pill px-4 py-2 fw-bold shadow-sm" onclick="loadMoreTemplates()">
+                <i class="fa fa-spinner me-2"></i> Muat Lebih Banyak (<span id="remainingCount">0</span> tersisa)
+            </button>
+        </div>
+    </main>
+
+    <!-- Mobile Bottom Navigation Bar (App-like) -->
+    <nav class="kz-mobile-bottom-bar d-flex d-md-none">
+        <button type="button" class="m-nav-item" onclick="focusSearch()">
+            <i class="fa fa-search"></i>
+            <span>Cari</span>
+        </button>
+        <button type="button" class="m-nav-item" data-bs-toggle="modal" data-bs-target="#categoryModal">
+            <i class="fa fa-th-large"></i>
+            <span>Kategori</span>
+        </button>
+        <a href="https://wa.me/?text=Halo%20Kangajey%20x%20Zeze%20Studio%2C%20saya%20tertarik%20konsultasi%20pembuatan%20undangan%20digital" target="_blank" class="m-nav-item m-nav-item-wa">
+            <i class="fab fa-whatsapp"></i>
+            <span>Konsultasi</span>
+        </a>
+        <button type="button" class="m-nav-item" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+            <i class="fa fa-arrow-up"></i>
+            <span>Ke Atas</span>
+        </button>
+    </nav>
+
+    <!-- Category Modal (Bottom Sheet on Mobile) -->
+    <div class="modal fade" id="categoryModal" tabindex="-1" aria-labelledby="categoryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-bottom-sheet">
+            <div class="modal-content border-0 shadow-lg" style="border-radius: 20px 20px 0 0;">
+                <div class="modal-sheet-handle d-block d-sm-none"></div>
+                <div class="modal-header bg-light py-2 px-3">
+                    <h6 class="modal-title fw-bold" id="categoryModalLabel">
+                        <i class="fa fa-th-large text-primary me-2"></i> Pilih Kategori Acara
+                    </h6>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-2" style="overflow-y: auto; max-height: 65vh;">
+                    <div class="list-group list-group-flush" id="modalCategoryList">
+                        <!-- Populated via JavaScript -->
+                    </div>
+                </div>
+                <div class="modal-footer bg-light p-2 border-0">
+                    <button type="button" class="btn btn-secondary rounded-pill btn-sm w-100" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Template Detail & Preview Modal (Bottom Sheet on Mobile) -->
+    <div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="detailModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-bottom-sheet">
+            <div class="modal-content border-0 shadow-lg" style="border-radius: 20px 20px 0 0;">
+                <div class="modal-sheet-handle d-block d-sm-none"></div>
+                <div class="modal-header bg-light py-2 px-3">
+                    <div>
+                        <h6 class="modal-title fw-bold mb-0 text-dark" id="modalTemplateTitle">Detail Tema</h6>
+                        <div class="small text-muted" style="font-size: 0.72rem;">Kangajey x Zeze Studio</div>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-3 p-md-4" style="overflow-y: auto; max-height: 75vh;">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 mb-3 mb-md-0 text-center">
+                            <div class="modal-device-frame">
+                                <div class="phone-mockup">
+                                    <img id="modalPreviewImg" src="Templates/_GeneralAttets/images/screenshoot.jpg" alt="Preview Template">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="mb-2">
+                                <span class="badge" id="modalPaketBadge" style="font-size: 0.78rem;">PREMIUM</span>
+                                <span class="badge bg-secondary ms-1" id="modalCategoryBadge" style="font-size: 0.78rem;">Pernikahan</span>
+                            </div>
+
+                            <h5 class="fw-bold text-dark mb-1" id="modalNameText">WEDDING PREMIUM056</h5>
+                            <p class="text-muted small mb-2" id="modalNoteText" style="font-size: 0.82rem;">
+                                Desain eksklusif dengan tata letak modern dan animasi elegan untuk momen spesial Anda.
+                            </p>
+
+                            <div class="card bg-light border-0 p-2 p-md-3 rounded-3 mb-3">
+                                <div class="fw-bold small text-dark mb-1" style="font-size: 0.82rem;"><i class="fa fa-check-circle text-success me-1"></i> Fitur Undangan Lengkap:</div>
+                                <ul class="small text-secondary mb-0 ps-3" style="font-size: 0.78rem; line-height: 1.5;">
+                                    <li>Cover pembuka eksklusif</li>
+                                    <li>Profil mempelai / penyelenggara acara</li>
+                                    <li>Integrasi Google Maps & petunjuk arah</li>
+                                    <li>Galeri foto kenangan & Countdown timer</li>
+                                    <li>Buku tamu, RSVP kehadiran & ucapan</li>
+                                    <li>Musik latar (Backsound lagu otomatis)</li>
+                                    <li>Fitur amplop digital / nomor rekening bank</li>
+                                </ul>
+                            </div>
+
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-primary rounded-pill py-2 fw-bold" id="modalCopyBtn" onclick="copyModalTemplate()">
+                                    <i class="fa fa-copy me-1"></i> Salin Nama Tema
+                                </button>
+                                <a id="modalWaBtn" href="#" target="_blank" class="btn btn-outline-success rounded-pill py-2 fw-bold">
+                                    <i class="fab fa-whatsapp me-1"></i> Pesan Tema Ini via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Back to Top (Desktop) -->
+    <button class="btn-back-top d-none d-md-flex" id="btnBackToTop" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Kembali ke atas">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- Toast Notification (Thumb friendly) -->
+    <div class="kz-toast-container">
+        <div id="kzToast" class="kz-toast">
+            <i class="fa fa-check-circle text-success fs-5"></i>
+            <span id="kzToastMsg">Nama template berhasil disalin!</span>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-auto py-4 bg-dark text-white text-center">
+        <div class="container px-3">
+            <div class="d-flex justify-content-center align-items-center mb-2">
+                <div class="brand-emblem me-2" style="width: 28px; height: 28px; font-size: 0.82rem;">KZ</div>
+                <span class="fw-bold fs-6">Kangajey x Zeze Studio</span>
+            </div>
+            <p class="small text-muted mb-2" style="font-size: 0.8rem;">
+                Penyedia Jasa Desain & Pembuatan Undangan Digital Online Eksklusif, Elegan, dan Terpercaya.
+            </p>
+            <div class="small text-secondary" style="font-size: 0.75rem;">
+                Copyright &copy; 2026 <strong>Kangajey x Zeze Studio</strong>. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 Bundle -->
+    <script src="js/bootstrap5.bundle.min.js"></script>
+    <script>
+        const ALL_TEMPLATES = [{"name": "WEDDING PREMIUM056", "demo": "inv-preview/wedding-premium056", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM056", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM055", "demo": "inv-preview/wedding-premium055", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM055", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM054", "demo": "inv-preview/wedding-premium054", "note": "Template wedding undangan premium dengan efek 3d animasi scrolling. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM054", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM053", "demo": "inv-preview/wedding-premium053", "note": "Template wedding undangan premium dengan efek 3d animasi scrolling. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM053", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM052", "demo": "inv-preview/wedding-premium052", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM052", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM051", "demo": "inv-preview/wedding-premium051", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM051", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM050", "demo": "inv-preview/wedding-premium050", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM050", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM049", "demo": "inv-preview/wedding-premium049", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM049", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM048", "demo": "inv-preview/wedding-premium048", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM048", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM047", "demo": "inv-preview/wedding-premium047", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM047", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM046", "demo": "inv-preview/wedding-premium046", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM046", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM045", "demo": "inv-preview/wedding-premium045", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM045", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM044", "demo": "inv-preview/wedding-premium044", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM044", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM043", "demo": "inv-preview/wedding-premium043", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM043", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM042", "demo": "inv-preview/wedding-premium042", "note": "Template wedding undangan premium. TEMA ADAT JAWA. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM042", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM041", "demo": "inv-preview/wedding-premium041", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM041", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM040", "demo": "inv-preview/wedding-premium040", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM040", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM039", "demo": "inv-preview/wedding-premium039", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM039", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM038", "demo": "inv-preview/wedding-premium038", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM038", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM037", "demo": "inv-preview/wedding-premium037", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM037", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM036", "demo": "inv-preview/wedding-premium036", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM036", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM035", "demo": "inv-preview/wedding-premium035", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM035", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM034", "demo": "inv-preview/wedding-premium034", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM034", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM033", "demo": "inv-preview/wedding-premium033", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM033", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM032", "demo": "inv-preview/wedding-premium032", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM032", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM031", "demo": "inv-preview/wedding-premium031", "note": "Template wedding undangan premium. TEMA ADAT BATAK. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM031", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM030", "demo": "inv-preview/wedding-premium030", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM030", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM029", "demo": "inv-preview/wedding-premium029", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM029", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM028", "demo": "inv-preview/wedding-premium028", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM028", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM027", "demo": "inv-preview/wedding-premium027", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM027", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM026", "demo": "inv-preview/wedding-premium026", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM026", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM025", "demo": "inv-preview/wedding-premium025", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM025", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM024", "demo": "inv-preview/wedding-premium024", "note": "Template wedding undangan premium estetik. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM024", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM023", "demo": "inv-preview/wedding-premium023", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM023", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM022", "demo": "inv-preview/wedding-premium022", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM022", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM021", "demo": "inv-preview/wedding-premium021", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM021", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM020", "demo": "inv-preview/wedding-premium020", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM020", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM019", "demo": "inv-preview/wedding-premium019", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM019", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM018", "demo": "inv-preview/wedding-premium018", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM018", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM017", "demo": "inv-preview/wedding-premium017", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM017", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM016", "demo": "inv-preview/wedding-premium016", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM016", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM015", "demo": "inv-preview/wedding-premium015", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM015", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM014", "demo": "inv-preview/wedding-premium014", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM014", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM013", "demo": "inv-preview/wedding-premium013", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM013", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM012", "demo": "inv-preview/wedding-premium012", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM012", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM011", "demo": "inv-preview/wedding-premium011", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM011", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM010", "demo": "inv-preview/wedding-premium010", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM010", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM009", "demo": "inv-preview/wedding-premium009", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM008", "demo": "inv-preview/wedding-premium008", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM007", "demo": "inv-preview/wedding-premium007", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM006", "demo": "inv-preview/wedding-premium006", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM005", "demo": "inv-preview/wedding-premium005", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM004", "demo": "inv-preview/wedding-premium004", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM003", "demo": "inv-preview/wedding-premium003", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu..", "template": "WEDDING-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM002", "demo": "inv-preview/wedding-premium002", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu", "template": "WEDDING-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING PREMIUM001", "demo": "inv-preview/wedding-premium001", "note": "Template wedding undangan premium. Cocok untuk undangan pernikahanmu", "template": "WEDDING-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING005", "demo": "inv-preview/wedding005", "note": "Template undangan keren, cocok untuk undangan pernikahan kamu...", "template": "WEDDING005", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING004", "demo": "inv-preview/wedding004", "note": "Template undangan keren, cocok untuk undangan pernikahan kamu...", "template": "WEDDING004", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING003", "demo": "inv-preview/wedding003", "note": "Template undangan keren, cocok untuk undangan pernikahan kamu...", "template": "WEDDING003", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING002", "demo": "inv-preview/wedding002", "note": "Template undangan keren, cocok untuk undangan pernikahan kamu...", "template": "WEDDING002", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WEDDING001", "demo": "inv-preview/wedding001", "note": "Template undangan keren, cocok untuk undangan pernikahan kamu...", "template": "WEDDING001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "2"]}, {"name": "WALIMATULURS PREMIUM038", "demo": "inv-preview/walimatulurs-premium038", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM038", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM037", "demo": "inv-preview/walimatulurs-premium037", "note": "Template undangan syar'i dengan efek 3d animasi scrolling. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM037", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM036", "demo": "inv-preview/walimatulurs-premium036", "note": "Template undangan syar'i dengan efek 3d animasi scrolling. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM036", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM035", "demo": "inv-preview/walimatulurs-premium035", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM035", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM034", "demo": "inv-preview/walimatulurs-premium034", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM034", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM033", "demo": "inv-preview/walimatulurs-premium033", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM033", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM032", "demo": "inv-preview/walimatulurs-premium032", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM032", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM031", "demo": "inv-preview/walimatulurs-premium031", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM031", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM030", "demo": "inv-preview/walimatulurs-premium030", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM030", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM029", "demo": "inv-preview/walimatulurs-premium029", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM029", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM028", "demo": "inv-preview/walimatulurs-premium028", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM028", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM027", "demo": "inv-preview/walimatulurs-premium027", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM027", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM026", "demo": "inv-preview/walimatulurs-premium026", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM026", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM025", "demo": "inv-preview/walimatulurs-premium025", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM025", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM024", "demo": "inv-preview/walimatulurs-premium024", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM024", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM023", "demo": "inv-preview/walimatulurs-premium023", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM023", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM022", "demo": "inv-preview/walimatulurs-premium022", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM022", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM021", "demo": "inv-preview/walimatulurs-premium021", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM021", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM020", "demo": "inv-preview/walimatulurs-premium020", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM020", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM019", "demo": "inv-preview/walimatulurs-premium019", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM019", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM018", "demo": "inv-preview/walimatulurs-premium018", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM018", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM017", "demo": "inv-preview/walimatulurs-premium017", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM017", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM016", "demo": "inv-preview/walimatulurs-premium016", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM016", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM015", "demo": "inv-preview/walimatulurs-premium015", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM015", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM014", "demo": "inv-preview/walimatulurs-premium014", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM014", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM013", "demo": "inv-preview/walimatulurs-premium013", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM013", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM012", "demo": "inv-preview/walimatulurs-premium012", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM012", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM011", "demo": "inv-preview/walimatulurs-premium011", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM011", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM010", "demo": "inv-preview/walimatulurs-premium010", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM010", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM009", "demo": "inv-preview/walimatulurs-premium009", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM008", "demo": "inv-preview/walimatulurs-premium008", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM007", "demo": "inv-preview/walimatulurs-premium007", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM006", "demo": "inv-preview/walimatulurs-premium006", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM005", "demo": "inv-preview/walimatulurs-premium005", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM004", "demo": "inv-preview/walimatulurs-premium004", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM003", "demo": "inv-preview/walimatulurs-premium003", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM002", "demo": "inv-preview/walimatulurs-premium002", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS PREMIUM001", "demo": "inv-preview/walimatulurs-premium001", "note": "Template undangan syar'i premium. Cocok untuk undangan pernikahanmu..", "template": "WALIMATULURS-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS003", "demo": "inv-preview/walimatulurs003", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS003", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS002", "demo": "inv-preview/walimatulurs002", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS002", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "WALIMATULURS001", "demo": "inv-preview/walimatulurs001", "note": "Template undangan syar'i. Cocok untuk undangan pernikahanmu...", "template": "WALIMATULURS001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "3"]}, {"name": "GOLDENWEDDING PREMIUM009", "demo": "inv-preview/goldenwedding-premium009", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "GOLDENWEDDING PREMIUM008", "demo": "inv-preview/goldenwedding-premium008", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "GOLDENWEDDING PREMIUM007", "demo": "inv-preview/goldenwedding-premium007", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "GOLDENWEDDING PREMIUM006", "demo": "inv-preview/goldenwedding-premium006", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "GOLDENWEDDING PREMIUM005", "demo": "inv-preview/goldenwedding-premium005", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "GOLDENWEDDING PREMIUM004", "demo": "inv-preview/goldenwedding-premium004", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "GOLDENWEDDING PREMIUM003", "demo": "inv-preview/goldenwedding-premium003", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "GOLDENWEDDING PREMIUM002", "demo": "inv-preview/goldenwedding-premium002", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "GOLDENWEDDING PREMIUM001", "demo": "inv-preview/goldenwedding-premium001", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "GOLDENWEDDING001", "demo": "inv-preview/goldenwedding001", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 50", "template": "GOLDENWEDDING001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "12"]}, {"name": "SILVERWEDDING PREMIUM009", "demo": "inv-preview/silverwedding-premium009", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "SILVERWEDDING PREMIUM008", "demo": "inv-preview/silverwedding-premium008", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "SILVERWEDDING PREMIUM007", "demo": "inv-preview/silverwedding-premium007", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "SILVERWEDDING PREMIUM006", "demo": "inv-preview/silverwedding-premium006", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "SILVERWEDDING PREMIUM005", "demo": "inv-preview/silverwedding-premium005", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "SILVERWEDDING PREMIUM004", "demo": "inv-preview/silverwedding-premium004", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "SILVERWEDDING PREMIUM003", "demo": "inv-preview/silverwedding-premium003", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "SILVERWEDDING PREMIUM001", "demo": "inv-preview/silverwedding-premium001", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "SILVERWEDDING PREMIUM002", "demo": "inv-preview/silverwedding-premium002", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING-PREMIUM002", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "SILVERWEDDING001", "demo": "inv-preview/silverwedding001", "note": "Template undangan keren, cocok untuk ulang tahun pernikahan ke 25...", "template": "SILVERWEDDING001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "11"]}, {"name": "KHITAN PREMIUM018", "demo": "inv-preview/khitan-premium018", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM018", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM017", "demo": "inv-preview/khitan-premium017", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM017", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM016", "demo": "inv-preview/khitan-premium016", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM016", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM015", "demo": "inv-preview/khitan-premium015", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM015", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM014", "demo": "inv-preview/khitan-premium014", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM014", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM013", "demo": "inv-preview/khitan-premium013", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM013", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM012", "demo": "inv-preview/khitan-premium012", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM012", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM011", "demo": "inv-preview/khitan-premium011", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM011", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM010", "demo": "inv-preview/khitan-premium010", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM010", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM009", "demo": "inv-preview/khitan-premium009", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM008", "demo": "inv-preview/khitan-premium008", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM007", "demo": "inv-preview/khitan-premium007", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM006", "demo": "inv-preview/khitan-premium006", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM005", "demo": "inv-preview/khitan-premium005", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM004", "demo": "inv-preview/khitan-premium004", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM003", "demo": "inv-preview/khitan-premium003", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM002", "demo": "inv-preview/khitan-premium002", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN PREMIUM001", "demo": "inv-preview/khitan-premium001", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN002", "demo": "inv-preview/khitan002", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN002", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "KHITAN001", "demo": "inv-preview/khitan001", "note": "Template undangan keren, cocok untuk undangan khitanan...", "template": "KHITAN001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "6"]}, {"name": "ULTH PREMIUM016", "demo": "inv-preview/ulth-premium016", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM016", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM015", "demo": "inv-preview/ulth-premium015", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM015", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM014", "demo": "inv-preview/ulth-premium014", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM014", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM013", "demo": "inv-preview/ulth-premium013", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM013", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM012", "demo": "inv-preview/ulth-premium012", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM012", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM011", "demo": "inv-preview/ulth-premium011", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM011", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM010", "demo": "inv-preview/ulth-premium010", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM010", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM009", "demo": "inv-preview/ulth-premium009", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM008", "demo": "inv-preview/ulth-premium008", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM007", "demo": "inv-preview/ulth-premium007", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM006", "demo": "inv-preview/ulth-premium006", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM005", "demo": "inv-preview/ulth-premium005", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM004", "demo": "inv-preview/ulth-premium004", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM003", "demo": "inv-preview/ulth-premium003", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM002", "demo": "inv-preview/ulth-premium002", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH PREMIUM001", "demo": "inv-preview/ulth-premium001", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH002", "demo": "inv-preview/ulth002", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH002", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ULTH001", "demo": "inv-preview/ulth001", "note": "Template undangan keren, cocok untuk undangan ulang tahun...", "template": "ULTH001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "9"]}, {"name": "ANNIVERSARY PREMIUM010", "demo": "inv-preview/anniversary-premium010", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM010", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY PREMIUM009", "demo": "inv-preview/anniversary-premium009", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY PREMIUM008", "demo": "inv-preview/anniversary-premium008", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY PREMIUM007", "demo": "inv-preview/anniversary-premium007", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY PREMIUM006", "demo": "inv-preview/anniversary-premium006", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY PREMIUM005", "demo": "inv-preview/anniversary-premium005", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY PREMIUM004", "demo": "inv-preview/anniversary-premium004", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY PREMIUM003", "demo": "inv-preview/anniversary-premium003", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY PREMIUM002", "demo": "inv-preview/anniversary-premium02", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY PREMIUM001", "demo": "inv-preview/anniversary-premium001", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "ANNIVERSARY001", "demo": "inv-preview/anniversary001", "note": "Template undangan keren, cocok untuk wedding anniversary kamu...", "template": "ANNIVERSARY001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "15"]}, {"name": "SWEET17 PREMIUM013", "demo": "inv-preview/sweet17-premium013", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17..", "template": "SWEET17-PREMIUM013", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM012", "demo": "inv-preview/sweet17-premium012", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17..", "template": "SWEET17-PREMIUM012", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM011", "demo": "inv-preview/sweet17-premium011", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17..", "template": "SWEET17-PREMIUM011", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM010", "demo": "inv-preview/sweet17-premium010", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17..", "template": "SWEET17-PREMIUM010", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM009", "demo": "inv-preview/sweet17-premium009", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17..", "template": "SWEET17-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM008", "demo": "inv-preview/sweet17-premium008", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM007", "demo": "inv-preview/sweet17-premium007", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM006", "demo": "inv-preview/sweet17-premium006", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM005", "demo": "inv-preview/sweet17-premium005", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM004", "demo": "inv-preview/sweet17-premium004", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM003", "demo": "inv-preview/sweet17-premium003", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM002", "demo": "inv-preview/sweet17-premium002", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17 PREMIUM001", "demo": "inv-preview/sweet17-premium001", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17_002", "demo": "inv-preview/sweet17_002", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17_002", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "SWEET17_001", "demo": "inv-preview/sweet17-001", "note": "Template undangan keren, cocok untuk undangan ulang tahun ke 17...", "template": "SWEET17_001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "10"]}, {"name": "AQIQAH PREMIUM017", "demo": "inv-preview/aqiqah-premium017", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM017", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM016", "demo": "inv-preview/aqiqah-premium016", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM016", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM015", "demo": "inv-preview/aqiqah-premium015", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM015", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM014", "demo": "inv-preview/aqiqah-premium014", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM014", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM013", "demo": "inv-preview/aqiqah-premium013", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM013", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM012", "demo": "inv-preview/aqiqah-premium012", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM012", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM011", "demo": "inv-preview/aqiqah-premium011", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM011", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM010", "demo": "inv-preview/aqiqah-premium010", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM010", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM009", "demo": "inv-preview/aqiqah-premium009", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM008", "demo": "inv-preview/aqiqah-premium008", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM007", "demo": "inv-preview/aqiqah-premium007", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM006", "demo": "inv-preview/aqiqah-premium006", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM005", "demo": "inv-preview/aqiqah-premium005", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM004", "demo": "inv-preview/aqiqah-premium004", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM003", "demo": "inv-preview/aqiqah-premium003", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM003", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM002", "demo": "inv-preview/aqiqah-premium002", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH PREMIUM001", "demo": "inv-preview/aqiqah-premium001", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH002", "demo": "inv-preview/aqiqah002", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH002", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "AQIQAH001", "demo": "inv-preview/aqiqah001", "note": "Template undangan keren, cocok untuk undangan tasyakuran aqiqah...", "template": "AQIQAH001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "18"]}, {"name": "GENERAL PREMIUM014", "demo": "inv-preview/general-premium014", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM014", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM013", "demo": "inv-preview/general-premium013", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM013", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM012", "demo": "inv-preview/general-premium012", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM012", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM011", "demo": "inv-preview/general-premium011", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM011", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM010", "demo": "inv-preview/general-premium010", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM010", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM009", "demo": "inv-preview/general-premium009", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM008", "demo": "inv-preview/general-premium008", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM007", "demo": "inv-preview/general-premium007", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM006", "demo": "inv-preview/general-premium006", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM005", "demo": "inv-preview/general-premium005", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM004", "demo": "inv-preview/general-premium004", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM003", "demo": "inv-preview/general-premium003", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM002", "demo": "inv-preview/general-premium002", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL PREMIUM001", "demo": "inv-preview/general-premium001", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "AI GENERATE INVITATION", "demo": "inv-preview/ai-generate-invitation", "note": "Buat undangan online lebih mudah dengan bantuan AI", "template": "AI-GENERATE-INVITATION", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL TEMPLATE005", "demo": "inv-preview/general-template005", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-TEMPLATE005", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL TEMPLATE004", "demo": "inv-preview/general-template004", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-TEMPLATE004", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL TEMPLATE003", "demo": "inv-preview/general-template003", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-TEMPLATE003", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL TEMPLATE002", "demo": "inv-preview/general-template002", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-TEMPLATE002", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "GENERAL TEMPLATE001", "demo": "inv-preview/general-template001", "note": "Template undangan keren, cocok untuk undangan berbagai acara kamu. Konten bisa disesuaikan dan diedit menggunakan smartphone", "template": "GENERAL-TEMPLATE001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "INVITATION BUILDER", "demo": "inv-preview/invitation-builder", "note": "Buat desain undanganmu sendiri cukup drag and drop. Semua acara bisa kamu buat dengan template ini.", "template": "INVITATION-BUILDER", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "20"]}, {"name": "ENGAGEMENT PREMIUM016", "demo": "inv-preview/engagement-premium016", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM016", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM015", "demo": "inv-preview/engagement-premium015", "note": "Template undangan premium dengan 3D scrolling effect. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM015", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM014", "demo": "inv-preview/engagement-premium014", "note": "Template undangan premium dengan 3D scrolling effect. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM014", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM013", "demo": "inv-preview/engagement-premium013", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM013", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM012", "demo": "inv-preview/engagement-premium012", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM012", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM011", "demo": "inv-preview/engagement-premium011", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM011", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM010", "demo": "inv-preview/engagement-premium010", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM010", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM009", "demo": "inv-preview/engagement-premium009", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM009", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM008", "demo": "inv-preview/engagement-premium008", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM008", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM007", "demo": "inv-preview/engagement-premium007", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM007", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM006", "demo": "inv-preview/engagement-premium006", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM006", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM005", "demo": "inv-preview/engagement-premium005", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM005", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM004", "demo": "inv-preview/engagement-premium004", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM004", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM003", "demo": "inv-preview/engagement-premium003", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM003", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM002", "demo": "inv-preview/engagement-premium002", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM002", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT PREMIUM001", "demo": "inv-preview/engagement-premium001", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT-PREMIUM001", "paket": "PREMIUM", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}, {"name": "ENGAGEMENT001", "demo": "inv-preview/engagement001", "note": "Template undangan premium. Cocok untuk undangan acara tunanganmu..", "template": "ENGAGEMENT001", "paket": "GRATIS", "category_id": "All", "category_name": "Semua", "categories": ["All", "21"]}];
+        const CATEGORIES = {"All": "Semua", "2": "Pernikahan » Umum", "3": "Pernikahan » Syar'i", "6": "Khitanan", "18": "Aqiqah", "20": "Umum (Bisa Untuk Berbagai Acara)", "9": "ULANG TAHUN » Umum", "10": "ULANG TAHUN » Sweet 17", "12": "ULANG TAHUN » Pernikahan Emas (Ultah Pernikahan 50)", "11": "ULANG TAHUN » Pernikahan Perak (Ultah Pernikahan 25)", "15": "ULANG TAHUN » Anniversary", "21": "Tunangan"};
+        const TEMPLATES_BY_CATEGORY = {"All": ["WEDDING-PREMIUM056", "WEDDING-PREMIUM055", "WEDDING-PREMIUM054", "WEDDING-PREMIUM053", "WEDDING-PREMIUM052", "WEDDING-PREMIUM051", "WEDDING-PREMIUM050", "WEDDING-PREMIUM049", "WEDDING-PREMIUM048", "WEDDING-PREMIUM047", "WEDDING-PREMIUM046", "WEDDING-PREMIUM045", "WEDDING-PREMIUM044", "WEDDING-PREMIUM043", "WEDDING-PREMIUM042", "WEDDING-PREMIUM041", "WEDDING-PREMIUM040", "WEDDING-PREMIUM039", "WEDDING-PREMIUM038", "WEDDING-PREMIUM037", "WEDDING-PREMIUM036", "WEDDING-PREMIUM035", "WEDDING-PREMIUM034", "WEDDING-PREMIUM033", "WEDDING-PREMIUM032", "WEDDING-PREMIUM031", "WEDDING-PREMIUM030", "WEDDING-PREMIUM029", "WEDDING-PREMIUM028", "WEDDING-PREMIUM027", "WEDDING-PREMIUM026", "WEDDING-PREMIUM025", "WEDDING-PREMIUM024", "WEDDING-PREMIUM023", "WEDDING-PREMIUM022", "WEDDING-PREMIUM021", "WEDDING-PREMIUM020", "WEDDING-PREMIUM019", "WEDDING-PREMIUM018", "WEDDING-PREMIUM017", "WEDDING-PREMIUM016", "WEDDING-PREMIUM015", "WEDDING-PREMIUM014", "WEDDING-PREMIUM013", "WEDDING-PREMIUM012", "WEDDING-PREMIUM011", "WEDDING-PREMIUM010", "WEDDING-PREMIUM009", "WEDDING-PREMIUM008", "WEDDING-PREMIUM007", "WEDDING-PREMIUM006", "WEDDING-PREMIUM005", "WEDDING-PREMIUM004", "WEDDING-PREMIUM003", "WEDDING-PREMIUM002", "WEDDING-PREMIUM001", "WEDDING005", "WEDDING004", "WEDDING003", "WEDDING002", "WEDDING001", "WALIMATULURS-PREMIUM038", "WALIMATULURS-PREMIUM037", "WALIMATULURS-PREMIUM036", "WALIMATULURS-PREMIUM035", "WALIMATULURS-PREMIUM034", "WALIMATULURS-PREMIUM033", "WALIMATULURS-PREMIUM032", "WALIMATULURS-PREMIUM031", "WALIMATULURS-PREMIUM030", "WALIMATULURS-PREMIUM029", "WALIMATULURS-PREMIUM028", "WALIMATULURS-PREMIUM027", "WALIMATULURS-PREMIUM026", "WALIMATULURS-PREMIUM025", "WALIMATULURS-PREMIUM024", "WALIMATULURS-PREMIUM023", "WALIMATULURS-PREMIUM022", "WALIMATULURS-PREMIUM021", "WALIMATULURS-PREMIUM020", "WALIMATULURS-PREMIUM019", "WALIMATULURS-PREMIUM018", "WALIMATULURS-PREMIUM017", "WALIMATULURS-PREMIUM016", "WALIMATULURS-PREMIUM015", "WALIMATULURS-PREMIUM014", "WALIMATULURS-PREMIUM013", "WALIMATULURS-PREMIUM012", "WALIMATULURS-PREMIUM011", "WALIMATULURS-PREMIUM010", "WALIMATULURS-PREMIUM009", "WALIMATULURS-PREMIUM008", "WALIMATULURS-PREMIUM007", "WALIMATULURS-PREMIUM006", "WALIMATULURS-PREMIUM005", "WALIMATULURS-PREMIUM004", "WALIMATULURS-PREMIUM003", "WALIMATULURS-PREMIUM002", "WALIMATULURS-PREMIUM001", "WALIMATULURS003", "WALIMATULURS002", "WALIMATULURS001", "GOLDENWEDDING-PREMIUM009", "GOLDENWEDDING-PREMIUM008", "GOLDENWEDDING-PREMIUM007", "GOLDENWEDDING-PREMIUM006", "GOLDENWEDDING-PREMIUM005", "GOLDENWEDDING-PREMIUM004", "GOLDENWEDDING-PREMIUM003", "GOLDENWEDDING-PREMIUM002", "GOLDENWEDDING-PREMIUM001", "GOLDENWEDDING001", "SILVERWEDDING-PREMIUM009", "SILVERWEDDING-PREMIUM008", "SILVERWEDDING-PREMIUM007", "SILVERWEDDING-PREMIUM006", "SILVERWEDDING-PREMIUM005", "SILVERWEDDING-PREMIUM004", "SILVERWEDDING-PREMIUM003", "SILVERWEDDING-PREMIUM001", "SILVERWEDDING-PREMIUM002", "SILVERWEDDING001", "KHITAN-PREMIUM018", "KHITAN-PREMIUM017", "KHITAN-PREMIUM016", "KHITAN-PREMIUM015", "KHITAN-PREMIUM014", "KHITAN-PREMIUM013", "KHITAN-PREMIUM012", "KHITAN-PREMIUM011", "KHITAN-PREMIUM010", "KHITAN-PREMIUM009", "KHITAN-PREMIUM008", "KHITAN-PREMIUM007", "KHITAN-PREMIUM006", "KHITAN-PREMIUM005", "KHITAN-PREMIUM004", "KHITAN-PREMIUM003", "KHITAN-PREMIUM002", "KHITAN-PREMIUM001", "KHITAN002", "KHITAN001", "ULTH-PREMIUM016", "ULTH-PREMIUM015", "ULTH-PREMIUM014", "ULTH-PREMIUM013", "ULTH-PREMIUM012", "ULTH-PREMIUM011", "ULTH-PREMIUM010", "ULTH-PREMIUM009", "ULTH-PREMIUM008", "ULTH-PREMIUM007", "ULTH-PREMIUM006", "ULTH-PREMIUM005", "ULTH-PREMIUM004", "ULTH-PREMIUM003", "ULTH-PREMIUM002", "ULTH-PREMIUM001", "ULTH002", "ULTH001", "ANNIVERSARY-PREMIUM010", "ANNIVERSARY-PREMIUM009", "ANNIVERSARY-PREMIUM008", "ANNIVERSARY-PREMIUM007", "ANNIVERSARY-PREMIUM006", "ANNIVERSARY-PREMIUM005", "ANNIVERSARY-PREMIUM004", "ANNIVERSARY-PREMIUM003", "ANNIVERSARY-PREMIUM002", "ANNIVERSARY-PREMIUM001", "ANNIVERSARY001", "SWEET17-PREMIUM013", "SWEET17-PREMIUM012", "SWEET17-PREMIUM011", "SWEET17-PREMIUM010", "SWEET17-PREMIUM009", "SWEET17-PREMIUM008", "SWEET17-PREMIUM007", "SWEET17-PREMIUM006", "SWEET17-PREMIUM005", "SWEET17-PREMIUM004", "SWEET17-PREMIUM003", "SWEET17-PREMIUM002", "SWEET17-PREMIUM001", "SWEET17_002", "SWEET17_001", "AQIQAH-PREMIUM017", "AQIQAH-PREMIUM016", "AQIQAH-PREMIUM015", "AQIQAH-PREMIUM014", "AQIQAH-PREMIUM013", "AQIQAH-PREMIUM012", "AQIQAH-PREMIUM011", "AQIQAH-PREMIUM010", "AQIQAH-PREMIUM009", "AQIQAH-PREMIUM008", "AQIQAH-PREMIUM007", "AQIQAH-PREMIUM006", "AQIQAH-PREMIUM005", "AQIQAH-PREMIUM004", "AQIQAH-PREMIUM003", "AQIQAH-PREMIUM002", "AQIQAH-PREMIUM001", "AQIQAH002", "AQIQAH001", "GENERAL-PREMIUM014", "GENERAL-PREMIUM013", "GENERAL-PREMIUM012", "GENERAL-PREMIUM011", "GENERAL-PREMIUM010", "GENERAL-PREMIUM009", "GENERAL-PREMIUM008", "GENERAL-PREMIUM007", "GENERAL-PREMIUM006", "GENERAL-PREMIUM005", "GENERAL-PREMIUM004", "GENERAL-PREMIUM003", "GENERAL-PREMIUM002", "GENERAL-PREMIUM001", "AI-GENERATE-INVITATION", "GENERAL-TEMPLATE005", "GENERAL-TEMPLATE004", "GENERAL-TEMPLATE003", "GENERAL-TEMPLATE002", "GENERAL-TEMPLATE001", "INVITATION-BUILDER", "ENGAGEMENT-PREMIUM016", "ENGAGEMENT-PREMIUM015", "ENGAGEMENT-PREMIUM014", "ENGAGEMENT-PREMIUM013", "ENGAGEMENT-PREMIUM012", "ENGAGEMENT-PREMIUM011", "ENGAGEMENT-PREMIUM010", "ENGAGEMENT-PREMIUM009", "ENGAGEMENT-PREMIUM008", "ENGAGEMENT-PREMIUM007", "ENGAGEMENT-PREMIUM006", "ENGAGEMENT-PREMIUM005", "ENGAGEMENT-PREMIUM004", "ENGAGEMENT-PREMIUM003", "ENGAGEMENT-PREMIUM002", "ENGAGEMENT-PREMIUM001", "ENGAGEMENT001"], "2": ["WEDDING-PREMIUM056", "WEDDING-PREMIUM055", "WEDDING-PREMIUM054", "WEDDING-PREMIUM053", "WEDDING-PREMIUM052", "WEDDING-PREMIUM051", "WEDDING-PREMIUM050", "WEDDING-PREMIUM049", "WEDDING-PREMIUM048", "WEDDING-PREMIUM047", "WEDDING-PREMIUM046", "WEDDING-PREMIUM045", "WEDDING-PREMIUM044", "WEDDING-PREMIUM043", "WEDDING-PREMIUM042", "WEDDING-PREMIUM041", "WEDDING-PREMIUM040", "WEDDING-PREMIUM039", "WEDDING-PREMIUM038", "WEDDING-PREMIUM037", "WEDDING-PREMIUM036", "WEDDING-PREMIUM035", "WEDDING-PREMIUM034", "WEDDING-PREMIUM033", "WEDDING-PREMIUM032", "WEDDING-PREMIUM031", "WEDDING-PREMIUM030", "WEDDING-PREMIUM029", "WEDDING-PREMIUM028", "WEDDING-PREMIUM027", "WEDDING-PREMIUM026", "WEDDING-PREMIUM025", "WEDDING-PREMIUM024", "WEDDING-PREMIUM023", "WEDDING-PREMIUM022", "WEDDING-PREMIUM021", "WEDDING-PREMIUM020", "WEDDING-PREMIUM019", "WEDDING-PREMIUM018", "WEDDING-PREMIUM017", "WEDDING-PREMIUM016", "WEDDING-PREMIUM015", "WEDDING-PREMIUM014", "WEDDING-PREMIUM013", "WEDDING-PREMIUM012", "WEDDING-PREMIUM011", "WEDDING-PREMIUM010", "WEDDING-PREMIUM009", "WEDDING-PREMIUM008", "WEDDING-PREMIUM007", "WEDDING-PREMIUM006", "WEDDING-PREMIUM005", "WEDDING-PREMIUM004", "WEDDING-PREMIUM003", "WEDDING-PREMIUM002", "WEDDING-PREMIUM001", "WEDDING005", "WEDDING004", "WEDDING003", "WEDDING002", "WEDDING001"], "3": ["WALIMATULURS-PREMIUM038", "WALIMATULURS-PREMIUM037", "WALIMATULURS-PREMIUM036", "WALIMATULURS-PREMIUM035", "WALIMATULURS-PREMIUM034", "WALIMATULURS-PREMIUM033", "WALIMATULURS-PREMIUM032", "WALIMATULURS-PREMIUM031", "WALIMATULURS-PREMIUM030", "WALIMATULURS-PREMIUM029", "WALIMATULURS-PREMIUM028", "WALIMATULURS-PREMIUM027", "WALIMATULURS-PREMIUM026", "WALIMATULURS-PREMIUM025", "WALIMATULURS-PREMIUM024", "WALIMATULURS-PREMIUM023", "WALIMATULURS-PREMIUM022", "WALIMATULURS-PREMIUM021", "WALIMATULURS-PREMIUM020", "WALIMATULURS-PREMIUM019", "WALIMATULURS-PREMIUM018", "WALIMATULURS-PREMIUM017", "WALIMATULURS-PREMIUM016", "WALIMATULURS-PREMIUM015", "WALIMATULURS-PREMIUM014", "WALIMATULURS-PREMIUM013", "WALIMATULURS-PREMIUM012", "WALIMATULURS-PREMIUM011", "WALIMATULURS-PREMIUM010", "WALIMATULURS-PREMIUM009", "WALIMATULURS-PREMIUM008", "WALIMATULURS-PREMIUM007", "WALIMATULURS-PREMIUM006", "WALIMATULURS-PREMIUM005", "WALIMATULURS-PREMIUM004", "WALIMATULURS-PREMIUM003", "WALIMATULURS-PREMIUM002", "WALIMATULURS-PREMIUM001", "WALIMATULURS003", "WALIMATULURS002", "WALIMATULURS001"], "6": ["KHITAN-PREMIUM018", "KHITAN-PREMIUM017", "KHITAN-PREMIUM016", "KHITAN-PREMIUM015", "KHITAN-PREMIUM014", "KHITAN-PREMIUM013", "KHITAN-PREMIUM012", "KHITAN-PREMIUM011", "KHITAN-PREMIUM010", "KHITAN-PREMIUM009", "KHITAN-PREMIUM008", "KHITAN-PREMIUM007", "KHITAN-PREMIUM006", "KHITAN-PREMIUM005", "KHITAN-PREMIUM004", "KHITAN-PREMIUM003", "KHITAN-PREMIUM002", "KHITAN-PREMIUM001", "KHITAN002", "KHITAN001"], "18": ["AQIQAH-PREMIUM017", "AQIQAH-PREMIUM016", "AQIQAH-PREMIUM015", "AQIQAH-PREMIUM014", "AQIQAH-PREMIUM013", "AQIQAH-PREMIUM012", "AQIQAH-PREMIUM011", "AQIQAH-PREMIUM010", "AQIQAH-PREMIUM009", "AQIQAH-PREMIUM008", "AQIQAH-PREMIUM007", "AQIQAH-PREMIUM006", "AQIQAH-PREMIUM005", "AQIQAH-PREMIUM004", "AQIQAH-PREMIUM003", "AQIQAH-PREMIUM002", "AQIQAH-PREMIUM001", "AQIQAH002", "AQIQAH001"], "20": ["GENERAL-PREMIUM014", "GENERAL-PREMIUM013", "GENERAL-PREMIUM012", "GENERAL-PREMIUM011", "GENERAL-PREMIUM010", "GENERAL-PREMIUM009", "GENERAL-PREMIUM008", "GENERAL-PREMIUM007", "GENERAL-PREMIUM006", "GENERAL-PREMIUM005", "GENERAL-PREMIUM004", "GENERAL-PREMIUM003", "GENERAL-PREMIUM002", "GENERAL-PREMIUM001", "AI-GENERATE-INVITATION", "GENERAL-TEMPLATE005", "GENERAL-TEMPLATE004", "GENERAL-TEMPLATE003", "GENERAL-TEMPLATE002", "GENERAL-TEMPLATE001", "INVITATION-BUILDER"], "9": ["ULTH-PREMIUM016", "ULTH-PREMIUM015", "ULTH-PREMIUM014", "ULTH-PREMIUM013", "ULTH-PREMIUM012", "ULTH-PREMIUM011", "ULTH-PREMIUM010", "ULTH-PREMIUM009", "ULTH-PREMIUM008", "ULTH-PREMIUM007", "ULTH-PREMIUM006", "ULTH-PREMIUM005", "ULTH-PREMIUM004", "ULTH-PREMIUM003", "ULTH-PREMIUM002", "ULTH-PREMIUM001", "ULTH002", "ULTH001"], "10": ["SWEET17-PREMIUM013", "SWEET17-PREMIUM012", "SWEET17-PREMIUM011", "SWEET17-PREMIUM010", "SWEET17-PREMIUM009", "SWEET17-PREMIUM008", "SWEET17-PREMIUM007", "SWEET17-PREMIUM006", "SWEET17-PREMIUM005", "SWEET17-PREMIUM004", "SWEET17-PREMIUM003", "SWEET17-PREMIUM002", "SWEET17-PREMIUM001", "SWEET17_002", "SWEET17_001"], "12": ["GOLDENWEDDING-PREMIUM009", "GOLDENWEDDING-PREMIUM008", "GOLDENWEDDING-PREMIUM007", "GOLDENWEDDING-PREMIUM006", "GOLDENWEDDING-PREMIUM005", "GOLDENWEDDING-PREMIUM004", "GOLDENWEDDING-PREMIUM003", "GOLDENWEDDING-PREMIUM002", "GOLDENWEDDING-PREMIUM001", "GOLDENWEDDING001"], "11": ["SILVERWEDDING-PREMIUM009", "SILVERWEDDING-PREMIUM008", "SILVERWEDDING-PREMIUM007", "SILVERWEDDING-PREMIUM006", "SILVERWEDDING-PREMIUM005", "SILVERWEDDING-PREMIUM004", "SILVERWEDDING-PREMIUM003", "SILVERWEDDING-PREMIUM001", "SILVERWEDDING-PREMIUM002", "SILVERWEDDING001"], "15": ["ANNIVERSARY-PREMIUM010", "ANNIVERSARY-PREMIUM009", "ANNIVERSARY-PREMIUM008", "ANNIVERSARY-PREMIUM007", "ANNIVERSARY-PREMIUM006", "ANNIVERSARY-PREMIUM005", "ANNIVERSARY-PREMIUM004", "ANNIVERSARY-PREMIUM003", "ANNIVERSARY-PREMIUM002", "ANNIVERSARY-PREMIUM001", "ANNIVERSARY001"], "21": ["ENGAGEMENT-PREMIUM016", "ENGAGEMENT-PREMIUM015", "ENGAGEMENT-PREMIUM014", "ENGAGEMENT-PREMIUM013", "ENGAGEMENT-PREMIUM012", "ENGAGEMENT-PREMIUM011", "ENGAGEMENT-PREMIUM010", "ENGAGEMENT-PREMIUM009", "ENGAGEMENT-PREMIUM008", "ENGAGEMENT-PREMIUM007", "ENGAGEMENT-PREMIUM006", "ENGAGEMENT-PREMIUM005", "ENGAGEMENT-PREMIUM004", "ENGAGEMENT-PREMIUM003", "ENGAGEMENT-PREMIUM002", "ENGAGEMENT-PREMIUM001", "ENGAGEMENT001"]};
+        const POPULAR_ORDER = ["WEDDING-PREMIUM056", "WEDDING-PREMIUM042", "WEDDING-PREMIUM051", "WEDDING-PREMIUM041", "WEDDING-PREMIUM054", "WEDDING-PREMIUM049", "WEDDING-PREMIUM055", "WEDDING-PREMIUM053", "WEDDING-PREMIUM050", "WEDDING-PREMIUM045", "WALIMATULURS-PREMIUM037", "WEDDING-PREMIUM052", "WEDDING-PREMIUM046", "WALIMATULURS-PREMIUM029", "WEDDING-PREMIUM044", "WEDDING-PREMIUM008", "KHITAN-PREMIUM018", "WEDDING-PREMIUM047", "KHITAN-PREMIUM014", "WEDDING-PREMIUM038", "WEDDING-PREMIUM033", "ENGAGEMENT-PREMIUM014", "ENGAGEMENT-PREMIUM013", "WEDDING-PREMIUM048", "WALIMATULURS-PREMIUM031", "WEDDING-PREMIUM043", "WALIMATULURS-PREMIUM026", "ULTH-PREMIUM012", "WEDDING-PREMIUM036", "WEDDING-PREMIUM035", "WEDDING-PREMIUM027", "KHITAN-PREMIUM012", "WEDDING-PREMIUM011", "GENERAL-PREMIUM013", "KHITAN-PREMIUM017", "GENERAL-PREMIUM011", "WALIMATULURS-PREMIUM030", "ULTH-PREMIUM013", "WEDDING-PREMIUM040", "WALIMATULURS-PREMIUM025", "WALIMATULURS-PREMIUM023", "WEDDING-PREMIUM031", "GENERAL-PREMIUM005", "WEDDING-PREMIUM029", "KHITAN-PREMIUM010", "WALIMATULURS-PREMIUM009", "SWEET17-PREMIUM002", "WEDDING-PREMIUM004", "WEDDING-PREMIUM002", "WALIMATULURS-PREMIUM038", "SWEET17-PREMIUM013", "ENGAGEMENT-PREMIUM015", "GENERAL-PREMIUM012", "WALIMATULURS-PREMIUM036", "WALIMATULURS-PREMIUM035", "WALIMATULURS-PREMIUM034", "AQIQAH-PREMIUM015", "GENERAL-PREMIUM010", "WALIMATULURS-PREMIUM028", "WEDDING-PREMIUM039", "GENERAL-PREMIUM008", "AQIQAH-PREMIUM013", "WEDDING-PREMIUM037", "GENERAL-PREMIUM007", "WEDDING-PREMIUM034", "WEDDING-PREMIUM030", "WALIMATULURS-PREMIUM018", "WEDDING-PREMIUM028", "AQIQAH-PREMIUM012", "AQIQAH-PREMIUM011", "ULTH-PREMIUM010", "WEDDING-PREMIUM026", "WALIMATULURS-PREMIUM013", "WEDDING-PREMIUM024", "ANNIVERSARY-PREMIUM002", "AQIQAH-PREMIUM006", "WALIMATULURS-PREMIUM005", "WEDDING-PREMIUM015", "WEDDING-PREMIUM014", "WEDDING-PREMIUM012", "ULTH-PREMIUM003", "WEDDING-PREMIUM007", "WEDDING-PREMIUM006", "ENGAGEMENT-PREMIUM016", "ULTH-PREMIUM016", "AQIQAH-PREMIUM017", "GENERAL-PREMIUM014", "GOLDENWEDDING-PREMIUM009", "SILVERWEDDING-PREMIUM009", "ANNIVERSARY-PREMIUM010", "SWEET17-PREMIUM012", "ULTH-PREMIUM015", "AQIQAH-PREMIUM016", "GOLDENWEDDING-PREMIUM008", "SILVERWEDDING-PREMIUM008", "ANNIVERSARY-PREMIUM009", "GOLDENWEDDING-PREMIUM007", "SILVERWEDDING-PREMIUM007", "ANNIVERSARY-PREMIUM008", "ENGAGEMENT-PREMIUM012", "SWEET17-PREMIUM011", "ULTH-PREMIUM014", "KHITAN-PREMIUM016", "WALIMATULURS-PREMIUM033", "WALIMATULURS-PREMIUM032", "ENGAGEMENT-PREMIUM011", "SILVERWEDDING-PREMIUM006", "GOLDENWEDDING-PREMIUM006", "ANNIVERSARY-PREMIUM007", "KHITAN-PREMIUM015", "AQIQAH-PREMIUM014", "SWEET17-PREMIUM010", "GENERAL-PREMIUM009", "WALIMATULURS-PREMIUM027", "GOLDENWEDDING-PREMIUM005", "SILVERWEDDING-PREMIUM005", "ANNIVERSARY-PREMIUM006", "ENGAGEMENT-PREMIUM010", "SWEET17-PREMIUM009", "WALIMATULURS-PREMIUM024", "ANNIVERSARY-PREMIUM005", "SWEET17-PREMIUM008", "ULTH-PREMIUM011", "ENGAGEMENT-PREMIUM009", "GENERAL-PREMIUM006", "ENGAGEMENT-PREMIUM008", "WALIMATULURS-PREMIUM022", "WALIMATULURS-PREMIUM021", "WALIMATULURS-PREMIUM020", "WALIMATULURS-PREMIUM019", "WEDDING-PREMIUM032", "WALIMATULURS-PREMIUM017", "KHITAN-PREMIUM013", "GENERAL-PREMIUM004", "GOLDENWEDDING-PREMIUM004", "SILVERWEDDING-PREMIUM004", "ANNIVERSARY-PREMIUM004", "ENGAGEMENT-PREMIUM007", "SWEET17-PREMIUM007", "KHITAN-PREMIUM011", "AQIQAH-PREMIUM010", "GENERAL-PREMIUM003", "WALIMATULURS-PREMIUM016", "SWEET17-PREMIUM006", "ENGAGEMENT-PREMIUM006", "ULTH-PREMIUM009", "AQIQAH-PREMIUM009", "WEDDING-PREMIUM025", "WALIMATULURS-PREMIUM015", "WALIMATULURS-PREMIUM014", "WALIMATULURS-PREMIUM012", "GENERAL-PREMIUM002", "GENERAL-PREMIUM001", "WEDDING-PREMIUM023", "WALIMATULURS-PREMIUM011", "ANNIVERSARY-PREMIUM003", "GOLDENWEDDING-PREMIUM003", "SILVERWEDDING-PREMIUM003", "GOLDENWEDDING-PREMIUM002", "WEDDING-PREMIUM022", "WALIMATULURS-PREMIUM010", "SWEET17-PREMIUM005", "AQIQAH-PREMIUM008", "KHITAN-PREMIUM009", "ULTH-PREMIUM008", "ENGAGEMENT-PREMIUM005", "WEDDING-PREMIUM021", "ENGAGEMENT-PREMIUM004", "AQIQAH-PREMIUM007", "KHITAN-PREMIUM008", "WALIMATULURS-PREMIUM008", "ULTH-PREMIUM007", "WEDDING-PREMIUM020", "WALIMATULURS-PREMIUM007", "WALIMATULURS-PREMIUM006", "WEDDING-PREMIUM019", "WEDDING-PREMIUM018", "KHITAN-PREMIUM007", "ULTH-PREMIUM006", "GOLDENWEDDING-PREMIUM001", "SILVERWEDDING-PREMIUM001", "ANNIVERSARY-PREMIUM001", "SWEET17-PREMIUM004", "ULTH-PREMIUM005", "ENGAGEMENT-PREMIUM003", "KHITAN-PREMIUM006", "AQIQAH-PREMIUM005", "WEDDING-PREMIUM017", "WEDDING-PREMIUM016", "WEDDING-PREMIUM013", "WALIMATULURS-PREMIUM004", "SWEET17-PREMIUM003", "ENGAGEMENT-PREMIUM002", "ULTH-PREMIUM004", "AQIQAH-PREMIUM004", "KHITAN-PREMIUM005", "WALIMATULURS-PREMIUM003", "ULTH-PREMIUM002", "AQIQAH-PREMIUM003", "KHITAN-PREMIUM004", "KHITAN-PREMIUM003", "AQIQAH-PREMIUM002", "ENGAGEMENT-PREMIUM001", "WEDDING-PREMIUM010", "WALIMATULURS-PREMIUM002", "WEDDING-PREMIUM009", "WALIMATULURS-PREMIUM001", "KHITAN-PREMIUM002", "WEDDING-PREMIUM005", "WEDDING-PREMIUM003", "SWEET17-PREMIUM001", "AQIQAH-PREMIUM001", "KHITAN-PREMIUM001", "ULTH-PREMIUM001", "WEDDING-PREMIUM001", "WEDDING002", "WEDDING001", "WEDDING004", "AI-GENERATE-INVITATION", "WEDDING005", "INVITATION-BUILDER", "WEDDING003", "WALIMATULURS002", "ULTH002", "KHITAN001", "WALIMATULURS001", "KHITAN002", "SWEET17_001", "WALIMATULURS003", "ULTH001", "ENGAGEMENT001", "AQIQAH002", "AQIQAH001", "GENERAL-TEMPLATE002", "GENERAL-TEMPLATE005", "SWEET17_002", "GENERAL-TEMPLATE003", "ANNIVERSARY001", "GENERAL-TEMPLATE004", "GOLDENWEDDING001", "SILVERWEDDING-PREMIUM002", "SILVERWEDDING001", "GENERAL-TEMPLATE001"];
+
+        // Precompute popular index
+        const popularIndexMap = {};
+        POPULAR_ORDER.forEach((code, idx) => {
+            popularIndexMap[code] = idx;
+        });
+
+        let currentCategory = 'All';
+        let currentPaket = 'ALL';
+        let currentOrder = 'newest';
+        let searchQuery = '';
+        let displayedCount = 0;
+        const PAGE_SIZE = 16;
+        let filteredTemplates = [];
+        let activeModalTemplateName = '';
+
+        // SVGs
+        const SVG_PREMIUM = `<svg style="width: 18px; height: 18px; vertical-align: middle; margin-right: 3px;" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+<path style="fill:#f78f8f" d="M19.707 25L25 19.707 37.793 32.5 32.5 32.5 32.5 37.793z"/>
+<path style="fill:#c74343" d="M25,20.414L36.586,32H33h-1v1v3.586L20.414,25L25,20.414 M25,19l-6,6l14,14v-6h6L25,19L25,19z"/>
+<path style="fill:#f78f8f" d="M7.5 32.5L2.207 32.5 15 19.707 20.293 25 7.5 37.793z"/>
+<path style="fill:#c74343" d="M15,20.414L19.586,25L8,36.586V33v-1H7H3.414L15,20.414 M15,19L1,33h6v6l14-14L15,19L15,19z"/>
+<path style="fill:#ffeea3" d="M20,30.5c-7.995,0-14.5-6.505-14.5-14.5S12.005,1.5,20,1.5S34.5,8.005,34.5,16S27.995,30.5,20,30.5z"/>
+<path style="fill:#ba9b48" d="M20,2c7.72,0,14,6.28,14,14s-6.28,14-14,14S6,23.72,6,16S12.28,2,20,2 M20,1C11.716,1,5,7.716,5,16 s6.716,15,15,15s15-6.716,15-15S28.284,1,20,1L20,1z"/>
+<path style="fill:#f5ce85" d="M20 5A11 11 0 1 0 20 27A11 11 0 1 0 20 5Z"/>
+<path style="fill:#967a44" d="M21.364,10.545v10.909h-1.886v-8.402c-0.342,0.244-1.061,0.525-2.447,0.876v-1.61c1.885-0.604,3.228-1.55,3.537-1.773H21.364z"/>
+</svg>`;
+        const SVG_GRATIS = `<svg style="width: 18px; height: 18px; vertical-align: middle; margin-right: 3px;" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+<path d="M8.007813 1.019531C7.890625 1.019531 7.769531 1.0625 7.671875 1.148438L6.464844 2.242188L4.867188 1.898438C4.609375 1.847656 4.367188 1.992188 4.289063 2.234375L3.789063 3.789063L2.234375 4.289063C1.992188 4.367188 1.847656 4.617188 1.898438 4.867188L1.929688 5L3.289063 5L4.339844 4.660156C4.492188 4.609375 4.609375 4.492188 4.660156 4.339844L5.101563 2.976563L6.503906 3.273438C6.660156 3.308594 6.824219 3.261719 6.945313 3.15625L8.007813 2.195313L9.074219 3.15625C9.191406 3.261719 9.355469 3.304688 9.515625 3.273438L10.917969 2.976563L11.359375 4.339844C11.410156 4.492188 11.527344 4.609375 11.679688 4.660156L12.710938 5L14.070313 5L14.101563 4.867188C14.152344 4.617188 14.007813 4.367188 13.765625 4.289063L12.210938 3.789063L11.710938 2.234375C11.632813 1.992188 11.390625 1.847656 11.132813 1.898438L9.535156 2.242188L8.328125 1.148438C8.230469 1.0625 8.109375 1.019531 8.007813 1.019531z" fill="#28a745"/>
+<path d="M4 6.5C4 5.67157 4.67157 5 5.5 5H10.5C11.3284 5 12 5.67157 12 6.5V13.5C12 14.3284 11.3284 15 10.5 15H5.5C4.67157 15 4 14.3284 4 13.5V6.5Z" fill="#20c997"/>
+</svg>`;
+
+        // Initialize on DOM Ready
+        document.addEventListener('DOMContentLoaded', () => {
+            renderCategoryChips();
+            renderModalCategoryList();
+            setupEventListeners();
+            applyFilters();
+
+            // Scroll listener for back to top
+            window.addEventListener('scroll', () => {
+                const btn = document.getElementById('btnBackToTop');
+                if (btn) {
+                    if (window.scrollY > 400) {
+                        btn.style.display = 'flex';
+                    } else {
+                        btn.style.display = 'none';
+                    }
+                }
+            });
+        });
+
+        function renderCategoryChips() {
+            const container = document.getElementById('categoryChipsContainer');
+            let html = '';
+            for (const [id, name] of Object.entries(CATEGORIES)) {
+                const count = TEMPLATES_BY_CATEGORY[id] ? TEMPLATES_BY_CATEGORY[id].length : (id === 'All' ? ALL_TEMPLATES.length : 0);
+                const activeClass = id === currentCategory ? 'active' : '';
+                html += `<div class="cat-chip ${activeClass}" onclick="selectCategory('${id}')">${name} (${count})</div>`;
+            }
+            container.innerHTML = html;
+        }
+
+        function renderModalCategoryList() {
+            const list = document.getElementById('modalCategoryList');
+            let html = '';
+            for (const [id, name] of Object.entries(CATEGORIES)) {
+                const count = TEMPLATES_BY_CATEGORY[id] ? TEMPLATES_BY_CATEGORY[id].length : (id === 'All' ? ALL_TEMPLATES.length : 0);
+                const isSelected = id === currentCategory ? 'bg-primary text-white' : '';
+                html += `
+                    <button type="button" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center py-2 px-3 ${isSelected}" onclick="selectCategory('${id}', true)">
+                        <span class="fw-semibold" style="font-size: 0.85rem;">${name}</span>
+                        <span class="badge ${id === currentCategory ? 'bg-white text-primary' : 'bg-light text-dark'} rounded-pill border">${count}</span>
+                    </button>
+                `;
+            }
+            list.innerHTML = html;
+        }
+
+        function setupEventListeners() {
+            // Search Input with Debounce & Clear Button
+            let debounceTimer;
+            const searchInput = document.getElementById('searchInput');
+            const clearBtn = document.getElementById('searchClearBtn');
+
+            searchInput.addEventListener('input', (e) => {
+                clearTimeout(debounceTimer);
+                const val = e.target.value.trim();
+                clearBtn.style.display = val.length > 0 ? 'block' : 'none';
+
+                debounceTimer = setTimeout(() => {
+                    searchQuery = val.toLowerCase();
+                    applyFilters();
+                }, 250);
+            });
+
+            // Paket Dropdown
+            document.getElementById('selectPaket').addEventListener('change', (e) => {
+                currentPaket = e.target.value;
+                applyFilters();
+            });
+
+            // Order Dropdown
+            document.getElementById('selectOrder').addEventListener('change', (e) => {
+                currentOrder = e.target.value;
+                applyFilters();
+            });
+        }
+
+        function clearSearchInput() {
+            const input = document.getElementById('searchInput');
+            input.value = '';
+            document.getElementById('searchClearBtn').style.display = 'none';
+            searchQuery = '';
+            applyFilters();
+            input.focus();
+        }
+
+        function focusSearch() {
+            const input = document.getElementById('searchInput');
+            input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            setTimeout(() => input.focus(), 300);
+        }
+
+        function selectCategory(catId, closeModal = false) {
+            currentCategory = catId;
+            document.getElementById('catNameBadge').innerText = CATEGORIES[catId] || 'Semua';
+            renderCategoryChips();
+            renderModalCategoryList();
+            applyFilters();
+
+            // Smooth scroll category chip into view
+            const activeChip = document.querySelector('.cat-chip.active');
+            if (activeChip) {
+                activeChip.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+            }
+
+            if (closeModal) {
+                const modalEl = document.getElementById('categoryModal');
+                const modal = bootstrap.Modal.getInstance(modalEl);
+                if (modal) modal.hide();
+            }
+        }
+
+        function applyFilters() {
+            // 1. Filter by Category
+            let list = [];
+            if (currentCategory === 'All') {
+                list = [...ALL_TEMPLATES];
+            } else {
+                const allowedCodes = new Set(TEMPLATES_BY_CATEGORY[currentCategory] || []);
+                list = ALL_TEMPLATES.filter(t => allowedCodes.has(t.template));
+            }
+
+            // 2. Filter by Paket
+            if (currentPaket !== 'ALL') {
+                list = list.filter(t => (t.paket || '').toUpperCase() === currentPaket);
+            }
+
+            // 3. Filter by Search Query
+            if (searchQuery) {
+                list = list.filter(t => {
+                    const name = (t.name || '').toLowerCase();
+                    const code = (t.template || '').toLowerCase();
+                    const note = (t.note || '').toLowerCase();
+                    return name.includes(searchQuery) || code.includes(searchQuery) || note.includes(searchQuery);
+                });
+            }
+
+            // 4. Sort
+            if (currentOrder === 'popular') {
+                list.sort((a, b) => {
+                    const rankA = popularIndexMap[a.template] !== undefined ? popularIndexMap[a.template] : 999;
+                    const rankB = popularIndexMap[b.template] !== undefined ? popularIndexMap[b.template] : 999;
+                    return rankA - rankB;
+                });
+            } else if (currentOrder === 'az') {
+                list.sort((a, b) => (a.name || '').localeCompare(b.name || ''));
+            } else if (currentOrder === 'za') {
+                list.sort((a, b) => (b.name || '').localeCompare(a.name || ''));
+            } else {
+                // newest: default order
+            }
+
+            filteredTemplates = list;
+            displayedCount = 0;
+
+            updateFilterAlert();
+            renderGrid(true);
+        }
+
+        function updateFilterAlert() {
+            const alertEl = document.getElementById('filterAlert');
+            const alertText = document.getElementById('filterAlertText');
+            const isFiltered = currentCategory !== 'All' || currentPaket !== 'ALL' || searchQuery !== '';
+
+            if (isFiltered) {
+                let parts = [];
+                if (currentCategory !== 'All') parts.push(`Kategori: <b>${CATEGORIES[currentCategory]}</b>`);
+                if (currentPaket !== 'ALL') parts.push(`Paket: <b>${currentPaket}</b>`);
+                if (searchQuery) parts.push(`Cari: "<b>${searchQuery}</b>"`);
+
+                alertText.innerHTML = `${parts.join(' &bull; ')} (${filteredTemplates.length} hasil)`;
+                alertEl.classList.remove('d-none');
+                alertEl.classList.add('d-flex');
+            } else {
+                alertEl.classList.add('d-none');
+                alertEl.classList.remove('d-flex');
+            }
+
+            document.getElementById('resultsCount').innerText = `${filteredTemplates.length} dari ${ALL_TEMPLATES.length} tema`;
+        }
+
+        function resetAllFilters() {
+            currentCategory = 'All';
+            currentPaket = 'ALL';
+            currentOrder = 'newest';
+            searchQuery = '';
+            document.getElementById('searchInput').value = '';
+            document.getElementById('searchClearBtn').style.display = 'none';
+            document.getElementById('selectPaket').value = 'ALL';
+            document.getElementById('selectOrder').value = 'newest';
+            document.getElementById('catNameBadge').innerText = 'Semua';
+            renderCategoryChips();
+            renderModalCategoryList();
+            applyFilters();
+        }
+
+        function renderGrid(reset = false) {
+            const grid = document.getElementById('templateGrid');
+            const emptyState = document.getElementById('emptyState');
+            const loadMoreContainer = document.getElementById('loadMoreContainer');
+
+            if (reset) {
+                grid.innerHTML = '';
+            }
+
+            if (filteredTemplates.length === 0) {
+                emptyState.classList.remove('d-none');
+                loadMoreContainer.classList.add('d-none');
+                return;
+            } else {
+                emptyState.classList.add('d-none');
+            }
+
+            const nextBatch = filteredTemplates.slice(displayedCount, displayedCount + PAGE_SIZE);
+            displayedCount += nextBatch.length;
+
+            let html = '';
+            nextBatch.forEach(t => {
+                const isPremium = (t.paket || '').toUpperCase() === 'PREMIUM';
+                const ribbonClass = isPremium ? 'ribbon-premium' : 'ribbon-gratis';
+                const badgeText = isPremium ? 'PREMIUM' : 'GRATIS';
+                const svgIcon = isPremium ? SVG_PREMIUM : SVG_GRATIS;
+                const localImg = `Templates/${t.template}/screenshoot.jpg`;
+
+                html += `
+                    <div class="col">
+                        <div class="template-card">
+                            <div class="thumb-box" onclick="openDetailModal('${t.name}', '${t.paket}', '${localImg}', '${t.note || ''}', '${t.category_name || ''}')">
+                                <span class="badge badge-ribbon ${ribbonClass}">${badgeText}</span>
+                                <img 
+                                    src="${localImg}" 
+                                    onerror="this.onerror=null;this.src='Templates/_GeneralAttets/images/screenshoot.jpg';" 
+                                    class="thumb-img" 
+                                    alt="${t.name}" 
+                                    loading="lazy"
+                                >
+                                <div class="thumb-hover-overlay">
+                                    <i class="fa fa-eye"></i> Lihat Detail
+                                </div>
+                            </div>
+                            <div class="card-body-content">
+                                <div class="template-name" title="${t.name}">${t.name}</div>
+                                <div class="paket-status-box">
+                                    ${svgIcon} 
+                                    <strong>${badgeText}</strong>
+                                </div>
+                            </div>
+                            <div class="card-actions">
+                                <div class="d-flex gap-1 gap-sm-2">
+                                    <button type="button" class="btn btn-view-preview btn-action-mobile px-2" onclick="openDetailModal('${t.name}', '${t.paket}', '${localImg}', '${t.note || ''}', '${t.category_name || ''}')" title="Lihat Detail">
+                                        <i class="fa fa-eye"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-copy-template btn-action-mobile flex-grow-1" onclick="copyTemplateName('${t.name}', this)">
+                                        <i class="fa fa-copy me-1"></i> <span>Salin Nama</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+
+            grid.insertAdjacentHTML('beforeend', html);
+
+            // Remaining count
+            const remaining = filteredTemplates.length - displayedCount;
+            if (remaining > 0) {
+                document.getElementById('remainingCount').innerText = remaining;
+                loadMoreContainer.classList.remove('d-none');
+            } else {
+                loadMoreContainer.classList.add('d-none');
+            }
+        }
+
+        function loadMoreTemplates() {
+            renderGrid(false);
+        }
+
+        // Copy template name function with haptic feedback & toast
+        function copyTemplateName(templateName, btnElement = null) {
+            if (!templateName) return;
+            
+            // Haptic vibration on supported mobile devices
+            if (navigator.vibrate) {
+                try { navigator.vibrate(40); } catch(e) {}
+            }
+
+            navigator.clipboard.writeText(templateName).then(() => {
+                showToast(`Nama tema <b>${templateName}</b> berhasil disalin!`);
+                if (btnElement) {
+                    const originalHtml = btnElement.innerHTML;
+                    btnElement.innerHTML = '<i class="fa fa-check me-1"></i> <span>Tersalin!</span>';
+                    btnElement.classList.add('copied');
+                    setTimeout(() => {
+                        btnElement.innerHTML = originalHtml;
+                        btnElement.classList.remove('copied');
+                    }, 2000);
+                }
+            }).catch(() => {
+                prompt('Salin nama template berikut:', templateName);
+            });
+        }
+
+        function showToast(message) {
+            const toast = document.getElementById('kzToast');
+            const msgEl = document.getElementById('kzToastMsg');
+            msgEl.innerHTML = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 2600);
+        }
+
+        // Detail Modal
+        function openDetailModal(name, paket, imgSrc, note, catName) {
+            activeModalTemplateName = name;
+            document.getElementById('modalTemplateTitle').innerText = name;
+            document.getElementById('modalNameText').innerText = name;
+            document.getElementById('modalPreviewImg').src = imgSrc;
+            document.getElementById('modalNoteText').innerText = note || 'Template undangan digital eksklusif karya Kangajey x Zeze Studio.';
+            
+            const paketBadge = document.getElementById('modalPaketBadge');
+            paketBadge.innerText = paket;
+            paketBadge.className = paket.toUpperCase() === 'PREMIUM' ? 'badge bg-warning text-dark' : 'badge bg-success';
+
+            document.getElementById('modalCategoryBadge').innerText = catName || 'Katalog Undangan';
+
+            // WhatsApp button prefilled text
+            const waMsg = encodeURIComponent(`Halo Kangajey x Zeze Studio, saya tertarik untuk memesan undangan digital dengan tema: "${name}" (${paket}). Mohon info selengkapnya ya!`);
+            document.getElementById('modalWaBtn').href = `https://wa.me/?text=${waMsg}`;
+
+            const modal = new bootstrap.Modal(document.getElementById('detailModal'));
+            modal.show();
+        }
+
+        function copyModalTemplate() {
+            if (activeModalTemplateName) {
+                copyTemplateName(activeModalTemplateName);
+            }
+        }
+    </script>
+</body>
+</html>
